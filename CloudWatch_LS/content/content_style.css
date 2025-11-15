@@ -1,0 +1,47 @@
+/* This is the main tooltip element */
+#log-analyzer-tooltip {
+  position: absolute;
+  z-index: 99999;
+  padding: 8px 12px;
+  background-color: #333;
+  color: white;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  max-width: 300px;
+  pointer-events: none; /* This is crucial! It lets you click "through" the tooltip */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  display: none; /* Hidden by default */
+}
+
+/* --- Status Styles --- */
+
+/* Style for "Analyzing..." */
+.log-analyzer-loading {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Style for "Safe" */
+.log-analyzer-safe {
+  background-color: #28a745; /* Green */
+  color: white;
+}
+
+/* Style for "Suspicious" */
+.log-analyzer-suspicious {
+  background-color: #ffc107; /* Yellow */
+  color: #212529; /* Dark text */
+}
+
+/* Style for "Malicious" */
+.log-analyzer-malicious {
+  background-color: #dc3545; /* Red */
+  color: white;
+}
+
+/* Style for "Error" */
+.log-analyzer-error {
+  background-color: #6c757d; /* Gray */
+  color: white;
+}
